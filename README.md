@@ -19,3 +19,12 @@ The pipeline annotates genes associated with coffee metabolism by building curat
 
 ## Repository structure
 
+
+
+## Data availability
+
+Raw sequencing data, intermediate files, and full results are **not included** — the associated manuscript is in preparation. The code and workflow documentation are shared as a learning portfolio.
+
+## Related work
+
+- Thesis poster: ISCB-Latin America SoIBio CCBCOL Conference on Bioinformatics 2024, Medellín.
