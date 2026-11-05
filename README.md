@@ -19,6 +19,7 @@ The pipeline annotates genes associated with coffee metabolism by building curat
 
 ## Repository structure
 
+Coffee-yeast-genome-annotation/ ├── README.md ├── .gitattributes ├── Catabolism.py # DIAMOND annotation of catabolism-related genes ├── Heatmap.py # heatmap visualization of annotation results ├── mergin.py # merges parsed results into combined tables ├── Plotting.py # additional plots (annotation summaries) ├── primers_design.py # primer design for phylogenetic/mitochondrial markers ├── Catabolism/ # curated reference gene reports (KEGG/UniProt) └── CVOs/ # curated reference gene reports
 
 
 ## Data availability
